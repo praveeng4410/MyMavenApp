@@ -1,14 +1,7 @@
-import java.util.Scanner;
+package com.example;
 
-public class UserInputExample {
+public class App {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        
-        System.out.print("Enter your name: ");
-        String name = scanner.nextLine();
-        
-        System.out.println("Hello, " + name + "!");
-        
-        scanner.close();
+        System.out.println("Hello Maven! Application is running successfully.");
     }
 }
